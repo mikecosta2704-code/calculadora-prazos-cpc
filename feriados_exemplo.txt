@@ -1,0 +1,4 @@
+# Feriados locais e dias sem expediente no tribunal (uma data por linha)
+# Confira sempre o calendário oficial do seu tribunal.
+2026-04-23 São Jorge (RJ)
+2026-01-20 São Sebastião (Rio de Janeiro capital)
